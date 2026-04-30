@@ -1,0 +1,13 @@
+button, a {
+    cursor: pointer
+}
+button {
+    color: #5b5b5b;
+    border-width: 0;
+    border-color: #000
+}
+button:hover {
+    transition: 100ms;
+    color: #000;
+    border-width: 2px;
+}
