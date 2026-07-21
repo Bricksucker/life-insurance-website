@@ -1,0 +1,10 @@
+name = "cornerstone-assurance"
+pages_build_output_dir = "."
+compatibility_date = "2026-07-01"
+
+# D1 database binding — the "leads" database is available in Functions as env.DB.
+# Fill in database_id after running the `wrangler d1 create` command in DEPLOY.md.
+[[d1_databases]]
+binding = "DB"
+database_name = "cornerstone-leads"
+database_id = "ac693483-8676-4ab6-baba-5a58e6c2d21a"
